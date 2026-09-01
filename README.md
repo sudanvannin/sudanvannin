@@ -1,5 +1,5 @@
 Felipe Sudan
-Data Engineering @ Localiza&Co | Estudante de Sistemas de Informação
+Data Engineering @ Localiza&Co | Formado em Sistemas de Informação
 <div style="display: inline_block">
 <img align="center" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img align="center" alt="Spark" src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white" />
@@ -8,8 +8,6 @@ Data Engineering @ Localiza&Co | Estudante de Sistemas de Informação
 <img align="center" alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 </div>
 
-
-Estudante do oitavo semestre de Sistemas de Informação na PUC Minas, atualmente trabalhando como Estagiário de Engenharia de Dados na Localiza&Co.
 
 
 🛠️ Tech Stack & Habilidades
