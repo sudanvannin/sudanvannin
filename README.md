@@ -1,46 +1,43 @@
-Felipe Sudan
-Data Engineering @ Localiza&Co | Formado em Sistemas de Informação
-<div style="display: inline_block">
-<img align="center" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img align="center" alt="Spark" src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white" />
-<img align="center" alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img align="center" alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-<img align="center" alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-</div>
+# Hi, I'm Felipe Sudan 👋
 
+**Data Engineer** at Localiza&Co, building batch and streaming pipelines that process terabytes of data a day on **GCP and AWS**.
 
+I design data platforms end to end: ingestion, transformation, orchestration, infrastructure as code and monitoring.
 
-🛠️ Tech Stack & Habilidades
-Estas são as tecnologias que utilizo no meu dia a dia e em projetos de estudo:
+🟢 **Open to freelance and consulting projects.** Pipelines, data warehouse/lakehouse setup, dbt modeling, cloud cost and reliability reviews.
 
-Linguagens de Programação: Python (Pandas, PySpark), SQL
+## Tech I use day to day
 
-Big Data e Processamento Distribuído: Apache Spark, Hadoop (Conceitos de HDFS e MapReduce)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apache-spark&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apache-airflow&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
 
-Orquestração de Workflows: Apache Airflow
+- **Processing:** Python (pandas, PySpark), SQL, Apache Spark (EMR, Glue), dbt
+- **Streaming:** Apache Kafka, Amazon Kinesis
+- **Orchestration:** Apache Airflow (MWAA), GitHub Actions
+- **Infrastructure:** Terraform, Docker, CI/CD (Azure DevOps, GitHub Actions)
+- **Observability:** Datadog, AWS CloudWatch, Grafana
 
-Cloud Computing (Experiência e Estudos): AWS (S3, Glue, EMR), Azure (Data Lake, Databricks), GCP (Cloud Storage, BigQuery)
+## Featured projects
 
-Bancos de Dados:
+| Project | What it shows |
+|---|---|
+| [**lol-esports-data**](https://github.com/sudanvannin/lol-esports-data) | Serverless lakehouse (DuckDB + MotherDuck) fed by scheduled GitHub Actions, a FastAPI web app and an XGBoost pre-match model (ROC AUC 0.71 on a temporal test set). |
+| [**datalakehouse**](https://github.com/sudanvannin/datalakehouse) | AWS lakehouse for mobility data: Terraform-provisioned S3 layers, tested NYC Taxi ingestion, Spark/Iceberg and Airflow on the roadmap. |
+| [**data-jobs-pipeline**](https://github.com/sudanvannin/data-jobs-pipeline) | End-to-end ELT: scrapers → PostgreSQL → dbt (staging/intermediate/marts) → Streamlit, orchestrated by Airflow in Docker. |
+| [**medallion-architecture**](https://github.com/sudanvannin/medallion-architecture) | Bronze/Silver/Gold pipeline with data validation, quality reports and a star schema in Parquet and PostgreSQL. |
 
-Relacionais: PostgreSQL, MySQL, SQL Server
+## Contact
 
-NoSQL: MongoDB
+- 💼 [LinkedIn](https://www.linkedin.com/in/felipe-sudan-177874153)
+- 📧 felipe.sudan@hotmail.com
 
-Ferramentas e Outros: Git, GitHub, Docker, Metodologias Ágeis (Scrum/Kanban)
-
-🔭 Áreas de Interesse
-Construção e otimização de pipelines de ETL / ELT.
-
-Modelagem de dados para Data Warehouses e Data Lakes.
-
-Processamento de dados em batch e streaming.
-
-Automação e monitoramento de fluxos de dados.
-
-Arquiteturas de dados na nuvem.
-
-📫 Como me Encontrar
-Vamos nos conectar e trocar ideias!
-
-📧 E-mail: felipe.sudan@hotmail.com
+🇧🇷 Também atendo em português.
